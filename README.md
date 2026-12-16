@@ -8,6 +8,18 @@
 
 上海中侨职业技术大学的非官方三维重建。免费提供个人离线体验，如已付费购买，请及时联系卖家或交易平台退款。
 
+## 看视频
+
+[**91 秒看玩法和下载教程**](https://raw.githubusercontent.com/baiyang0924/zhongqiao-walk/main/media/start.mp4)　·　从 00:40 开始看下载、解压和启动步骤。GitHub 页面上的按钮采用放大示意。
+
+| 成片 | 看点 |
+| --- | --- |
+| [中侨光影志 · 竖屏预告](https://raw.githubusercontent.com/baiyang0924/zhongqiao-walk/main/media/teaser.mp4) · 00:59 | 从建筑轮廓到雨后的校园 |
+| [这次，校园由你来逛](https://raw.githubusercontent.com/baiyang0924/zhongqiao-walk/main/media/tour.mp4) · 02:35 | 早期版本的实机操作回放，跟着键鼠提示进图书馆、换光影、飞到钟楼前 |
+| [制作特辑](https://raw.githubusercontent.com/baiyang0924/zhongqiao-walk/main/media/making.mp4) · 01:20 | 建筑拆解和分层演示，看看校园怎样逐步成形 |
+
+视频采用压缩版 MP4。部分浏览器会直接下载文件。普通话解说由 AI 合成。配乐包括《下课以后》《等一场雨，再看一次晚霞》和《逐格归位》。
+
 ## 第一次启动
 
 1. 用 Windows 电脑点击顶部下载链接，或在 Releases 的 Assets 中选择 **Zhongqiao-12-Windows.zip**。GitHub 自动生成的 Source code 只包含这个展示仓库的页面与媒体。
@@ -34,3 +46,4 @@
 欢迎分享本页和注明来源的游玩视频。此仓库仅提供成片、图片、介绍与可运行版本，不提供建模母版、开发工程或二次开发授权。请勿冒名发布、转售或重新打包分发。第三方组件按各自许可使用，详见游戏包。
 
 喜欢这趟校园漫游，欢迎在页面右上角点 **Star**，也可以到 Issues 留下你想去的下一站。
+
