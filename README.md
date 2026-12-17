@@ -1,6 +1,6 @@
 # 中侨漫游
 
-**[免费下载 Windows 版 · 740 MB](https://github.com/baiyang0924/zhongqiao-walk/releases/download/campus-12/Zhongqiao-12-Windows.zip)**　｜　[发布页与文件校验](https://github.com/baiyang0924/zhongqiao-walk/releases/tag/campus-12)　｜　制作 [baiyang0924](https://github.com/baiyang0924)
+**[免费下载 Windows 版 · 744 MB](https://github.com/baiyang0924/zhongqiao-walk/releases/download/campus-12/Zhongqiao-12-Windows.zip)**　｜　[发布页与文件校验](https://github.com/baiyang0924/zhongqiao-walk/releases/tag/campus-12)　｜　制作 [baiyang0924](https://github.com/baiyang0924)
 
 从南门进校，穿过香樟路，到图书馆二楼回望广场。等钟楼亮起晚霞，按 F 飞上去，看一眼表盘上的本地时间。
 
