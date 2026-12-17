@@ -18,7 +18,7 @@
 | [这次，校园由你来逛](https://raw.githubusercontent.com/baiyang0924/zhongqiao-walk/main/media/tour.mp4) · 02:35 | 早期版本的实机操作回放，跟着键鼠提示进图书馆、换光影、飞到钟楼前 |
 | [制作特辑](https://raw.githubusercontent.com/baiyang0924/zhongqiao-walk/main/media/making.mp4) · 01:20 | 建筑拆解和分层演示，看看校园怎样逐步成形 |
 
-视频采用压缩版 MP4。部分浏览器会直接下载文件。普通话解说由 AI 合成。配乐包括《下课以后》《等一场雨，再看一次晚霞》和《逐格归位》。
+视频采用压缩版 MP4。部分浏览器会直接下载文件。普通话解说由 AI 合成。配乐均为原创包括《下课以后》《等一场雨，再看一次晚霞》和《逐格归位》。
 
 ## 第一次启动
 
